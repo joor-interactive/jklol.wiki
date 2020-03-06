@@ -1,0 +1,1 @@
+Upgrades provide additional actions or power ups such as building more [Progress](Progress).
