@@ -1,1 +1,1 @@
-Keystrokes generate Progress which is used to create [PR](PR)
+Keystrokes generate Progress which is used to create [PR](PR)s
