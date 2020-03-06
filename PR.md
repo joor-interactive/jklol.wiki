@@ -1,0 +1,1 @@
+PRs are the way that you can cash in your [Progress](Progress) for [XP](XP)
