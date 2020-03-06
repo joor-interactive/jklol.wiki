@@ -1,0 +1,1 @@
+XP is used to buy [Upgrades](Upgrades).
